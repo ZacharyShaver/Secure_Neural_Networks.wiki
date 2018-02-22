@@ -15,5 +15,5 @@ The network i am building is a four layered network with three inputs and one ou
 The table takes in three values p, q, and z and has a specific output based on the logic.
 This neural network is built in c++ and i will create the training data myself using the logic table as a rough input.
 
-##Here is the code i used for my network 
+## Here is the code i used for my network 
 add in the code once you update the code to take three input values and work on the logical output part of the code 
